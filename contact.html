@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+
+
+
+<header>
+    <div class="container nav-container">
+        <a href="index.html" class="logo"> Babylon GYM </a>
+        <button id="menu-btn" class="menu-btn" aria-label="Toggle Menu">=</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About & Schedule</a></li>
+                <li><a href="contact.html" class="active">Contact & Tools</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container page-content">
+    <h1>Contact Us & Fitness Tools</h1>
+
+    <div class="contact-grid">
+        <!-- Contact Form -->
+        <section class="form-box">
+            <h2>Send a Message</h2>
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="Phone">Phone Number:</label>
+                    <input type="tel" id="Phone" name="Phone" placeholder="077********" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" placeholder="Membership inquiry" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Send Message</button>
+                <p id="form-feedback" class="feedback-msg"></p>
+            </form>
+        </section>
+
+        <!-- Contact Info + JS Calorie Calculator -->
+        <div class="side-column">
+            <section class="info-box">
+                <h2>Gym Location & Info</h2>
+                <p><strong>Address:</strong> [ALkadia / ALtarbia Street]</p>
+                <p><strong>Phone:</strong> [0781 220 3399]</p>
+                <p><strong>Working Hours:</strong> Sat - Thu, 8:00 AM - 11:00 PM</p>
+            </section>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 [  Babylon GYM  ]. All rights reserved.</p>
+        <p>Address: [ Babylon  ] | Phone: [0781 220 3399  ]</p>
+    </div>
+</footer>
+
+<script src="script/script.js"></script>
+</body>
+</html>
